@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const ETHERSCAN_API_KEY = "RT1Q2V74BJJI3H2P2RSSN5HCUBFQV27ZHX";
-const TELE_BOT_TOKEN = "7865685830:AAE6dnpYk4EMeoyA_zvjgmrrlwpzJcPHCKc";
+const TELE_BOT_TOKEN = "id bot token";
 const TELE_CHAT_ID = "1747619090";
 
 const CHECK_INTERVAL = 30_000; // check mỗi 30s
